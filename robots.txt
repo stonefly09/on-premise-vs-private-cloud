@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://on-premise-vs-private-cloud.vercel.app/
